@@ -1,0 +1,9 @@
+langchain
+streamlit
+openai
+duckdb
+pandas
+python-dotenv
+langchain_core
+langchain-google-genai
+langchain-groq
